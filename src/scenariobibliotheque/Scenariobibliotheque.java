@@ -25,11 +25,20 @@ public class Scenariobibliotheque {
         Livre l3 = new Livre("L'Etranger", 184, camus);
 
         System.out.println();
-        l1.afficherLivre();
-        l2.afficherLivre();
-        l3.afficherLivre();
+       
+        Bibliotheque maBibi = new Bibliotheque();
+
+       
+        maBibi.ajouterLivre(l1);
+        maBibi.ajouterLivre(l2);
+
+  
+        maBibi.afficherTout();
     }
 }
+       
+    
+
    
     
 
